@@ -64,6 +64,8 @@ def main() -> None:
             "pyproject.toml",
             "requirements.txt",
             "requirements-github.txt",
+            "model-to-algorithm.csv",
+            "model-to-algorithm.md",
             "sources.lock.json",
             "THIRD_PARTY.md",
             "LICENSE",
