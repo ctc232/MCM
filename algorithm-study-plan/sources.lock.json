@@ -1,0 +1,115 @@
+{
+  "schema_version": 1,
+  "verified_at": "2026-12-28",
+  "note": "Versions in requirements.txt are official builds from the tagged GitHub sources listed here. Commit values are peeled tag commits used for source pinning.",
+  "sources": [
+    {
+      "package": "numpy",
+      "version": "2.5.5",
+      "repository": "https://github.com/numpy/numpy",
+      "tag": "v2.5.5",
+      "commit": "afcbc6d21a88a7b59c5bfe115198e24ed51b3dae",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/numpy/numpy/blob/v2.5.5/LICENSE.txt"
+    },
+    {
+      "package": "pandas",
+      "version": "3.1.2",
+      "repository": "https://github.com/pandas-dev/pandas",
+      "tag": "v3.1.2",
+      "commit": "c00460c6f8607524c07f0b506fb232256e1dded2",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/pandas-dev/pandas/blob/v3.1.2/LICENSE"
+    },
+    {
+      "package": "scipy",
+      "version": "1.18.1",
+      "repository": "https://github.com/scipy/scipy",
+      "tag": "v1.18.1",
+      "commit": "e4e854eaa8f18d807cd3496028e257e36caa93cc",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/scipy/scipy/blob/v1.18.1/LICENSE.txt"
+    },
+    {
+      "package": "statsmodels",
+      "version": "0.15.0",
+      "repository": "https://github.com/statsmodels/statsmodels",
+      "tag": "v0.15.0",
+      "commit": "278ff9950636cdd4939b4055e339a8e681d79cab",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/statsmodels/statsmodels/blob/v0.15.0/LICENSE.txt"
+    },
+    {
+      "package": "scikit-learn",
+      "version": "1.10.0",
+      "repository": "https://github.com/scikit-learn/scikit-learn",
+      "tag": "1.10.0",
+      "commit": "6bc0bbcca5e0d30fec68ec4be8363e5a1a787516",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/scikit-learn/scikit-learn/blob/1.10.0/COPYING"
+    },
+    {
+      "package": "networkx",
+      "version": "3.7",
+      "repository": "https://github.com/networkx/networkx",
+      "tag": "networkx-3.7",
+      "commit": "49ca2290b80c1389eb4d8d8e49dcba73f8fec016",
+      "license": "BSD-3-Clause",
+      "license_url": "https://github.com/networkx/networkx/blob/networkx-3.7/LICENSE.txt"
+    },
+    {
+      "package": "cvxpy",
+      "version": "1.10.0",
+      "repository": "https://github.com/cvxpy/cvxpy",
+      "tag": "v1.10.0",
+      "commit": "2f5d07a86711602da08388a75c13ef1fb8c8e814",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/cvxpy/cvxpy/blob/v1.10.0/LICENSE"
+    },
+    {
+      "package": "ortools",
+      "version": "9.15.6755",
+      "repository": "https://github.com/google/or-tools",
+      "tag": "v9.15",
+      "commit": "551ad10d94835c99e5e1e684500d3db398c0e345",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/google/or-tools/blob/v9.15/LICENSE"
+    },
+    {
+      "package": "pymoo",
+      "version": "0.6.2",
+      "repository": "https://github.com/the-dual-space/pymoo",
+      "tag": "0.6.2",
+      "commit": "217af1554f864ab9358d88eb883091adb78cb44a",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/the-dual-space/pymoo/blob/0.6.2/LICENSE"
+    },
+    {
+      "package": "mesa",
+      "version": "3.5.5",
+      "repository": "https://github.com/mesa/mesa",
+      "tag": "v3.5.5",
+      "commit": "1b6ec5f24a48a5a8a287ece9dc4b302e1aa7cd5b",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/mesa/mesa/blob/v3.5.5/LICENSE"
+    },
+    {
+      "package": "xgboost",
+      "version": "3.5.0",
+      "repository": "https://github.com/dmlc/xgboost",
+      "tag": "v3.5.0",
+      "commit": "e7af83f73036892b4f82b08f73efe06b3904e392",
+      "license": "Apache-2.0",
+      "license_url": "https://github.com/dmlc/xgboost/blob/v3.5.0/LICENSE"
+    },
+    {
+      "package": "matplotlib",
+      "version": "3.11.2",
+      "repository": "https://github.com/matplotlib/matplotlib",
+      "tag": "v3.11.2",
+      "commit": "d3ca9172e392048ec242b90e8423e88d1a3000b2",
+      "license": "Matplotlib License",
+      "license_url": "https://github.com/matplotlib/matplotlib/blob/v3.11.2/LICENSE/LICENSE"
+    }
+  ]
+}

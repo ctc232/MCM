@@ -1,0 +1,16 @@
+# Optional source install from pinned official GitHub commits.
+# The default requirements.txt uses binary wheels produced from these same
+# tagged source releases. Native packages may take a long time to build.
+numpy @ git+https://github.com/numpy/numpy.git@afcbc6d21a88a7b59c5bfe115198e24ed51b3dae
+pandas @ git+https://github.com/pandas-dev/pandas.git@c00460c6f8607524c07f0b506fb232256e1dded2
+scipy @ git+https://github.com/scipy/scipy.git@e4e854eaa8f18d807cd3496028e257e36caa93cc
+statsmodels @ git+https://github.com/statsmodels/statsmodels.git@278ff9950636cdd4939b4055e339a8e681d79cab
+scikit-learn @ git+https://github.com/scikit-learn/scikit-learn.git@6bc0bbcca5e0d30fec68ec4be8363e5a1a787516
+networkx @ git+https://github.com/networkx/networkx.git@49ca2290b80c1389eb4d8d8e49dcba73f8fec016
+cvxpy @ git+https://github.com/cvxpy/cvxpy.git@2f5d07a86711602da08388a75c13ef1fb8c8e814
+ortools @ git+https://github.com/google/or-tools.git@551ad10d94835c99e5e1e684500d3db398c0e345
+pymoo @ git+https://github.com/the-dual-space/pymoo.git@217af1554f864ab9358d88eb883091adb78cb44a
+mesa @ git+https://github.com/mesa/mesa.git@1b6ec5f24a48a5a8a287ece9dc4b302e1aa7cd5b
+xgboost @ git+https://github.com/dmlc/xgboost.git@e7af83f73036892b4f82b08f73efe06b3904e392
+matplotlib @ git+https://github.com/matplotlib/matplotlib.git@d3ca9172e392048ec242b90e8423e88d1a3000b2
+pytest==9.2.0
