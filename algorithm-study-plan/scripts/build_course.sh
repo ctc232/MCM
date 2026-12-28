@@ -16,7 +16,7 @@ python3 scripts/generate_figures.py
 "$TYPST_BIN" compile --font-path "$FONT_PATH" \
   course-source/02-常用算法查阅手册.typ dist/02-常用算法查阅手册.pdf
 "$TYPST_BIN" compile --font-path "$FONT_PATH" \
-  course-source/03-算法练习与真题模拟.typ dist/03-算法练习与真题模拟.pdf
+  course-source/03-算法学习目录与执行清单.typ dist/03-算法学习目录与执行清单.pdf
 "$TYPST_BIN" compile --font-path "$FONT_PATH" \
   course-source/04-小组使用说明.typ dist/04-小组使用说明.pdf
 

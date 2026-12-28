@@ -19,7 +19,7 @@
 | XGBoost | [dmlc/xgboost](https://github.com/dmlc/xgboost) | 3.5.0 | Apache-2.0 | 梯度提升树 |
 | Matplotlib | [matplotlib/matplotlib](https://github.com/matplotlib/matplotlib) | 3.11.2 | Matplotlib License | 图表与课程配图 |
 
-包装、教学示例、课程文本与练习由本项目编写，采用根目录 `LICENSE` 中的 MIT
+包装、教学示例、课程文本与执行目录由本项目编写，采用根目录 `LICENSE` 中的 MIT
 许可证。第三方项目仍分别采用表中许可证；再分发其源码或二进制时，请保留各自许可证和
 版权声明。`requirements-github.txt` 提供了按上述提交直接安装源码的可选路径，默认安装
 不采用该路径，以免花费大量时间编译 NumPy、SciPy、OR-Tools 等原生扩展。

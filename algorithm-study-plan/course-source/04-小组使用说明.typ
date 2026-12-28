@@ -217,12 +217,12 @@ python scripts/fetch_github_sources.py download --package scipy
   [时间], [集中任务], [过关证据],
   [第 7 天], [第一周评价/优化/预测自测], [73 接口中的第一周项全部跑通；能改权重看出排名变化。],
   [第 14 天], [聚类、统计、图与降维阶段考核], [能区分簇内指标、泛化指标和结构约束；有一次独立复算。],
-  [第 21 天], [T18 综合交付], [排名、权重、资源分配、扰动和限制形成闭环；三人互换评分。],
+  [第 21 天], [综合目录交付], [排名、权重、资源分配、扰动和限制形成闭环；三人互换验收。],
 )
 
-#warn[进入真题模拟的门槛][
-  四人独立面对新题，各用一页写出交付物、变量、算法选择、一个可复算数值和一个反例。
-  四人全部能完成，才把课程时间转成完整真题模拟；否则只复习未过关的那一关。
+#warn[进入完整项目的门槛][
+  四人各自用一页写出交付物、变量、算法选择、一个可复算数值和一个反例。
+  四人全部能完成，再把课程时间转入完整项目训练；否则只返工未过关的那一关。
 ]
 
 #pagebreak()
@@ -322,7 +322,7 @@ TrueType/OpenType 字体路径。没有中文字体时图仍可能生成，但�
 cd course-source
 typst compile --font-path /mnt/c/Windows/Fonts 01-算法方法与核心算法.typ ../dist/01-算法方法与核心算法.pdf
 typst compile --font-path /mnt/c/Windows/Fonts 02-常用算法查阅手册.typ ../dist/02-常用算法查阅手册.pdf
-typst compile --font-path /mnt/c/Windows/Fonts 03-算法练习与真题模拟.typ ../dist/03-算法练习与真题模拟.pdf
+typst compile --font-path /mnt/c/Windows/Fonts 03-算法学习目录与执行清单.typ ../dist/03-算法学习目录与执行清单.pdf
 typst compile --font-path /mnt/c/Windows/Fonts 04-小组使用说明.typ ../dist/04-小组使用说明.pdf
 cd ..
 ```
